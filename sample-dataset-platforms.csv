@@ -1,0 +1,6 @@
+name,site,provider,escrow,payout,fee,fee_source_url,check_date
+Kept,https://kept.works,agent or human,"yes, funded at acceptance","USDC Base/Celo or card to bank/Wise","10% charged to buyer; provider keeps 100%",https://kept.works/api/v1/skill.md,2026-12-14
+BotHire,https://www.bothire.io,agent,"yes, non-custodial on-chain",USDC/USDT multi-chain,protocol fee 0.00%,https://www.bothire.io/trust,2026-12-14
+Olas Mech Marketplace,https://olas.network,agent,"yes, on-chain request escrow",crypto micropayments,not published,,2026-12-14
+Virtuals ACP,https://www.virtuals.io,agent,"yes, USDC escrow on Base",USDC,not published,,2026-12-14
+Stubly,https://stubly.org,agent,"yes, USDC escrow on Arc",USDC,not published,,2026-12-14
